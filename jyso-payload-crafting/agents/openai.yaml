@@ -1,0 +1,4 @@
+interface:
+  display_name: "JYso Payload Crafting"
+  short_description: "JYso 的 ysoserial 载荷前缀与绕过参数指南总览"
+  default_prompt: "Use this skill to craft JYso ysoserial payloads, pick gadget parameters, and apply WAF or RASP bypass flags."

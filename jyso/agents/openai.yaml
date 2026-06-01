@@ -1,0 +1,4 @@
+interface:
+  display_name: "JYso"
+  short_description: "JYso 总入口：JNDI、Payload、格式输出与 Exploit 指南"
+  default_prompt: "Use this skill as the main JYso entrypoint to choose between JNDI routes, ysoserial payload crafting, marshalsec-style format output, and standalone exploit entrypoints."

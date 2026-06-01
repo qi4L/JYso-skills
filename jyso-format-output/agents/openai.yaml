@@ -1,0 +1,4 @@
+interface:
+  display_name: "JYso Format Output"
+  short_description: "JYso 的 marshalsec 风格多格式输出指南总览"
+  default_prompt: "Use this skill to emit JYso payloads in Hessian, XStream, Kryo, JYaml, JsonIO, YamlBeans, Castor, or Jackson formats."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "JYso JNDI Workflows"
+  short_description: "JYso 的 JNDI 启动、路由编排与隐藏技巧总览"
+  default_prompt: "Use this skill to operate JYso in JNDI mode, choose routes, and hide or shorten LDAP/RMI payload paths."
